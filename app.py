@@ -1,7 +1,7 @@
 """
 app.py — Unified Water Intelligence Dashboard
 AI-Based Water Demand, Supply & Storage Optimisation | TechBharat C2-21
-Student: Bera Yashwant Pavan Kumar
+Students: Yashaswi Arja,Bera Yashwant Pavan Kumar
 
 Integrates both operational scenario suites in one application:
   1. Track C + A + B — Bulk Storage & Monsoon Planner (1–14 day daily horizon):
@@ -1225,7 +1225,7 @@ st.title("💧 Water Intelligence — Demand, Supply & Storage Optimisation")
 st.caption(
     "AI-Based Water Demand, Supply & Storage Optimisation · "
     "TechBharat Problem Statement **C2-21** · "
-    "Student: **Bera Yashwant Pavan Kumar**"
+    "Students: **Yashaswi Arja**, **Bera Yashwant Pavan Kumar**"
 )
 
 with st.sidebar:
