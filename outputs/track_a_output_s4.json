@@ -1,0 +1,1014 @@
+{
+  "scenario_id": "S4",
+  "forecast_start_hour": 0,
+  "horizon_hours": 24,
+  "wtp_inflow_kl_h": 1224.9999999999998,
+  "forecasts": [
+    {
+      "zone_id": "Z1",
+      "forecast_hour": 0,
+      "abs_hour": 0,
+      "p10_kl": 49.279,
+      "p50_kl": 56.101,
+      "p90_kl": 62.923,
+      "baseline_level_pct": 65.0
+    },
+    {
+      "zone_id": "Z1",
+      "forecast_hour": 1,
+      "abs_hour": 1,
+      "p10_kl": 46.064,
+      "p50_kl": 52.601,
+      "p90_kl": 59.139,
+      "baseline_level_pct": 65.0
+    },
+    {
+      "zone_id": "Z1",
+      "forecast_hour": 2,
+      "abs_hour": 2,
+      "p10_kl": 44.321,
+      "p50_kl": 51.059,
+      "p90_kl": 57.797,
+      "baseline_level_pct": 65.0
+    },
+    {
+      "zone_id": "Z1",
+      "forecast_hour": 3,
+      "abs_hour": 3,
+      "p10_kl": 51.96,
+      "p50_kl": 60.705,
+      "p90_kl": 69.451,
+      "baseline_level_pct": 65.0
+    },
+    {
+      "zone_id": "Z1",
+      "forecast_hour": 4,
+      "abs_hour": 4,
+      "p10_kl": 53.299,
+      "p50_kl": 63.452,
+      "p90_kl": 73.604,
+      "baseline_level_pct": 65.0
+    },
+    {
+      "zone_id": "Z1",
+      "forecast_hour": 5,
+      "abs_hour": 5,
+      "p10_kl": 62.373,
+      "p50_kl": 75.919,
+      "p90_kl": 89.466,
+      "baseline_level_pct": 65.0
+    },
+    {
+      "zone_id": "Z1",
+      "forecast_hour": 6,
+      "abs_hour": 6,
+      "p10_kl": 91.613,
+      "p50_kl": 114.288,
+      "p90_kl": 136.963,
+      "baseline_level_pct": 65.0
+    },
+    {
+      "zone_id": "Z1",
+      "forecast_hour": 7,
+      "abs_hour": 7,
+      "p10_kl": 93.958,
+      "p50_kl": 120.208,
+      "p90_kl": 146.457,
+      "baseline_level_pct": 65.0
+    },
+    {
+      "zone_id": "Z1",
+      "forecast_hour": 8,
+      "abs_hour": 8,
+      "p10_kl": 90.824,
+      "p50_kl": 119.004,
+      "p90_kl": 147.184,
+      "baseline_level_pct": 65.0
+    },
+    {
+      "zone_id": "Z1",
+      "forecast_hour": 9,
+      "abs_hour": 9,
+      "p10_kl": 80.64,
+      "p50_kl": 107.914,
+      "p90_kl": 135.188,
+      "baseline_level_pct": 65.0
+    },
+    {
+      "zone_id": "Z1",
+      "forecast_hour": 10,
+      "abs_hour": 10,
+      "p10_kl": 74.199,
+      "p50_kl": 100.928,
+      "p90_kl": 127.657,
+      "baseline_level_pct": 65.0
+    },
+    {
+      "zone_id": "Z1",
+      "forecast_hour": 11,
+      "abs_hour": 11,
+      "p10_kl": 72.041,
+      "p50_kl": 99.027,
+      "p90_kl": 126.013,
+      "baseline_level_pct": 65.0
+    },
+    {
+      "zone_id": "Z1",
+      "forecast_hour": 12,
+      "abs_hour": 12,
+      "p10_kl": 74.184,
+      "p50_kl": 102.35,
+      "p90_kl": 130.517,
+      "baseline_level_pct": 65.0
+    },
+    {
+      "zone_id": "Z1",
+      "forecast_hour": 13,
+      "abs_hour": 13,
+      "p10_kl": 72.715,
+      "p50_kl": 99.954,
+      "p90_kl": 127.192,
+      "baseline_level_pct": 65.0
+    },
+    {
+      "zone_id": "Z1",
+      "forecast_hour": 14,
+      "abs_hour": 14,
+      "p10_kl": 74.89,
+      "p50_kl": 101.868,
+      "p90_kl": 128.846,
+      "baseline_level_pct": 65.0
+    },
+    {
+      "zone_id": "Z1",
+      "forecast_hour": 15,
+      "abs_hour": 15,
+      "p10_kl": 73.211,
+      "p50_kl": 97.972,
+      "p90_kl": 122.733,
+      "baseline_level_pct": 65.0
+    },
+    {
+      "zone_id": "Z1",
+      "forecast_hour": 16,
+      "abs_hour": 16,
+      "p10_kl": 77.774,
+      "p50_kl": 101.906,
+      "p90_kl": 126.037,
+      "baseline_level_pct": 65.0
+    },
+    {
+      "zone_id": "Z1",
+      "forecast_hour": 17,
+      "abs_hour": 17,
+      "p10_kl": 83.066,
+      "p50_kl": 106.272,
+      "p90_kl": 129.478,
+      "baseline_level_pct": 65.0
+    },
+    {
+      "zone_id": "Z1",
+      "forecast_hour": 18,
+      "abs_hour": 18,
+      "p10_kl": 85.783,
+      "p50_kl": 107.015,
+      "p90_kl": 128.247,
+      "baseline_level_pct": 65.0
+    },
+    {
+      "zone_id": "Z1",
+      "forecast_hour": 19,
+      "abs_hour": 19,
+      "p10_kl": 82.915,
+      "p50_kl": 100.923,
+      "p90_kl": 118.931,
+      "baseline_level_pct": 65.0
+    },
+    {
+      "zone_id": "Z1",
+      "forecast_hour": 20,
+      "abs_hour": 20,
+      "p10_kl": 69.085,
+      "p50_kl": 82.244,
+      "p90_kl": 95.403,
+      "baseline_level_pct": 65.0
+    },
+    {
+      "zone_id": "Z1",
+      "forecast_hour": 21,
+      "abs_hour": 21,
+      "p10_kl": 64.086,
+      "p50_kl": 74.873,
+      "p90_kl": 85.659,
+      "baseline_level_pct": 65.0
+    },
+    {
+      "zone_id": "Z1",
+      "forecast_hour": 22,
+      "abs_hour": 22,
+      "p10_kl": 55.261,
+      "p50_kl": 63.662,
+      "p90_kl": 72.063,
+      "baseline_level_pct": 65.0
+    },
+    {
+      "zone_id": "Z1",
+      "forecast_hour": 23,
+      "abs_hour": 23,
+      "p10_kl": 48.944,
+      "p50_kl": 55.891,
+      "p90_kl": 62.837,
+      "baseline_level_pct": 65.0
+    },
+    {
+      "zone_id": "Z2",
+      "forecast_hour": 0,
+      "abs_hour": 0,
+      "p10_kl": 26.256,
+      "p50_kl": 29.891,
+      "p90_kl": 33.525,
+      "baseline_level_pct": 53.01
+    },
+    {
+      "zone_id": "Z2",
+      "forecast_hour": 1,
+      "abs_hour": 1,
+      "p10_kl": 24.916,
+      "p50_kl": 28.452,
+      "p90_kl": 31.989,
+      "baseline_level_pct": 51.11
+    },
+    {
+      "zone_id": "Z2",
+      "forecast_hour": 2,
+      "abs_hour": 2,
+      "p10_kl": 28.673,
+      "p50_kl": 33.032,
+      "p90_kl": 37.391,
+      "baseline_level_pct": 48.91
+    },
+    {
+      "zone_id": "Z2",
+      "forecast_hour": 3,
+      "abs_hour": 3,
+      "p10_kl": 28.893,
+      "p50_kl": 33.756,
+      "p90_kl": 38.619,
+      "baseline_level_pct": 46.66
+    },
+    {
+      "zone_id": "Z2",
+      "forecast_hour": 4,
+      "abs_hour": 4,
+      "p10_kl": 27.917,
+      "p50_kl": 33.234,
+      "p90_kl": 38.551,
+      "baseline_level_pct": 44.44
+    },
+    {
+      "zone_id": "Z2",
+      "forecast_hour": 5,
+      "abs_hour": 5,
+      "p10_kl": 28.92,
+      "p50_kl": 35.201,
+      "p90_kl": 41.482,
+      "baseline_level_pct": 42.1
+    },
+    {
+      "zone_id": "Z2",
+      "forecast_hour": 6,
+      "abs_hour": 6,
+      "p10_kl": 60.669,
+      "p50_kl": 75.685,
+      "p90_kl": 90.701,
+      "baseline_level_pct": 37.05
+    },
+    {
+      "zone_id": "Z2",
+      "forecast_hour": 7,
+      "abs_hour": 7,
+      "p10_kl": 137.958,
+      "p50_kl": 176.501,
+      "p90_kl": 215.043,
+      "baseline_level_pct": 25.28
+    },
+    {
+      "zone_id": "Z2",
+      "forecast_hour": 8,
+      "abs_hour": 8,
+      "p10_kl": 184.932,
+      "p50_kl": 242.311,
+      "p90_kl": 299.69,
+      "baseline_level_pct": 25.28
+    },
+    {
+      "zone_id": "Z2",
+      "forecast_hour": 9,
+      "abs_hour": 9,
+      "p10_kl": 185.315,
+      "p50_kl": 247.991,
+      "p90_kl": 310.668,
+      "baseline_level_pct": 25.28
+    },
+    {
+      "zone_id": "Z2",
+      "forecast_hour": 10,
+      "abs_hour": 10,
+      "p10_kl": 178.025,
+      "p50_kl": 242.156,
+      "p90_kl": 306.286,
+      "baseline_level_pct": 25.28
+    },
+    {
+      "zone_id": "Z2",
+      "forecast_hour": 11,
+      "abs_hour": 11,
+      "p10_kl": 168.599,
+      "p50_kl": 231.755,
+      "p90_kl": 294.911,
+      "baseline_level_pct": 25.28
+    },
+    {
+      "zone_id": "Z2",
+      "forecast_hour": 12,
+      "abs_hour": 12,
+      "p10_kl": 164.774,
+      "p50_kl": 227.337,
+      "p90_kl": 289.9,
+      "baseline_level_pct": 25.28
+    },
+    {
+      "zone_id": "Z2",
+      "forecast_hour": 13,
+      "abs_hour": 13,
+      "p10_kl": 169.848,
+      "p50_kl": 233.472,
+      "p90_kl": 297.096,
+      "baseline_level_pct": 25.28
+    },
+    {
+      "zone_id": "Z2",
+      "forecast_hour": 14,
+      "abs_hour": 14,
+      "p10_kl": 170.636,
+      "p50_kl": 232.105,
+      "p90_kl": 293.574,
+      "baseline_level_pct": 25.28
+    },
+    {
+      "zone_id": "Z2",
+      "forecast_hour": 15,
+      "abs_hour": 15,
+      "p10_kl": 162.887,
+      "p50_kl": 217.978,
+      "p90_kl": 273.068,
+      "baseline_level_pct": 25.28
+    },
+    {
+      "zone_id": "Z2",
+      "forecast_hour": 16,
+      "abs_hour": 16,
+      "p10_kl": 144.456,
+      "p50_kl": 189.276,
+      "p90_kl": 234.097,
+      "baseline_level_pct": 25.28
+    },
+    {
+      "zone_id": "Z2",
+      "forecast_hour": 17,
+      "abs_hour": 17,
+      "p10_kl": 137.887,
+      "p50_kl": 176.41,
+      "p90_kl": 214.932,
+      "baseline_level_pct": 25.28
+    },
+    {
+      "zone_id": "Z2",
+      "forecast_hour": 18,
+      "abs_hour": 18,
+      "p10_kl": 103.695,
+      "p50_kl": 129.36,
+      "p90_kl": 155.025,
+      "baseline_level_pct": 25.28
+    },
+    {
+      "zone_id": "Z2",
+      "forecast_hour": 19,
+      "abs_hour": 19,
+      "p10_kl": 71.348,
+      "p50_kl": 86.843,
+      "p90_kl": 102.339,
+      "baseline_level_pct": 25.28
+    },
+    {
+      "zone_id": "Z2",
+      "forecast_hour": 20,
+      "abs_hour": 20,
+      "p10_kl": 46.073,
+      "p50_kl": 54.849,
+      "p90_kl": 63.625,
+      "baseline_level_pct": 25.28
+    },
+    {
+      "zone_id": "Z2",
+      "forecast_hour": 21,
+      "abs_hour": 21,
+      "p10_kl": 31.431,
+      "p50_kl": 36.722,
+      "p90_kl": 42.012,
+      "baseline_level_pct": 22.84
+    },
+    {
+      "zone_id": "Z2",
+      "forecast_hour": 22,
+      "abs_hour": 22,
+      "p10_kl": 30.342,
+      "p50_kl": 34.955,
+      "p90_kl": 39.568,
+      "baseline_level_pct": 20.51
+    },
+    {
+      "zone_id": "Z2",
+      "forecast_hour": 23,
+      "abs_hour": 23,
+      "p10_kl": 25.867,
+      "p50_kl": 29.538,
+      "p90_kl": 33.21,
+      "baseline_level_pct": 20.0
+    },
+    {
+      "zone_id": "Z3",
+      "forecast_hour": 0,
+      "abs_hour": 0,
+      "p10_kl": 86.161,
+      "p50_kl": 98.088,
+      "p90_kl": 110.016,
+      "baseline_level_pct": 48.08
+    },
+    {
+      "zone_id": "Z3",
+      "forecast_hour": 1,
+      "abs_hour": 1,
+      "p10_kl": 72.704,
+      "p50_kl": 83.023,
+      "p90_kl": 93.342,
+      "baseline_level_pct": 44.76
+    },
+    {
+      "zone_id": "Z3",
+      "forecast_hour": 2,
+      "abs_hour": 2,
+      "p10_kl": 67.599,
+      "p50_kl": 77.876,
+      "p90_kl": 88.153,
+      "baseline_level_pct": 41.64
+    },
+    {
+      "zone_id": "Z3",
+      "forecast_hour": 3,
+      "abs_hour": 3,
+      "p10_kl": 62.698,
+      "p50_kl": 73.25,
+      "p90_kl": 83.803,
+      "baseline_level_pct": 38.71
+    },
+    {
+      "zone_id": "Z3",
+      "forecast_hour": 4,
+      "abs_hour": 4,
+      "p10_kl": 69.432,
+      "p50_kl": 82.657,
+      "p90_kl": 95.882,
+      "baseline_level_pct": 35.4
+    },
+    {
+      "zone_id": "Z3",
+      "forecast_hour": 5,
+      "abs_hour": 5,
+      "p10_kl": 177.353,
+      "p50_kl": 215.872,
+      "p90_kl": 254.39,
+      "baseline_level_pct": 35.4
+    },
+    {
+      "zone_id": "Z3",
+      "forecast_hour": 6,
+      "abs_hour": 6,
+      "p10_kl": 285.674,
+      "p50_kl": 356.379,
+      "p90_kl": 427.085,
+      "baseline_level_pct": 31.65
+    },
+    {
+      "zone_id": "Z3",
+      "forecast_hour": 7,
+      "abs_hour": 7,
+      "p10_kl": 338.547,
+      "p50_kl": 433.128,
+      "p90_kl": 527.71,
+      "baseline_level_pct": 22.77
+    },
+    {
+      "zone_id": "Z3",
+      "forecast_hour": 8,
+      "abs_hour": 8,
+      "p10_kl": 264.626,
+      "p50_kl": 346.732,
+      "p90_kl": 428.838,
+      "baseline_level_pct": 20.0
+    },
+    {
+      "zone_id": "Z3",
+      "forecast_hour": 9,
+      "abs_hour": 9,
+      "p10_kl": 191.883,
+      "p50_kl": 256.781,
+      "p90_kl": 321.679,
+      "baseline_level_pct": 20.0
+    },
+    {
+      "zone_id": "Z3",
+      "forecast_hour": 10,
+      "abs_hour": 10,
+      "p10_kl": 144.683,
+      "p50_kl": 196.802,
+      "p90_kl": 248.922,
+      "baseline_level_pct": 20.0
+    },
+    {
+      "zone_id": "Z3",
+      "forecast_hour": 11,
+      "abs_hour": 11,
+      "p10_kl": 128.976,
+      "p50_kl": 177.289,
+      "p90_kl": 225.602,
+      "baseline_level_pct": 20.0
+    },
+    {
+      "zone_id": "Z3",
+      "forecast_hour": 12,
+      "abs_hour": 12,
+      "p10_kl": 156.781,
+      "p50_kl": 216.309,
+      "p90_kl": 275.837,
+      "baseline_level_pct": 20.0
+    },
+    {
+      "zone_id": "Z3",
+      "forecast_hour": 13,
+      "abs_hour": 13,
+      "p10_kl": 152.63,
+      "p50_kl": 209.805,
+      "p90_kl": 266.979,
+      "baseline_level_pct": 20.0
+    },
+    {
+      "zone_id": "Z3",
+      "forecast_hour": 14,
+      "abs_hour": 14,
+      "p10_kl": 139.209,
+      "p50_kl": 189.357,
+      "p90_kl": 239.505,
+      "baseline_level_pct": 20.0
+    },
+    {
+      "zone_id": "Z3",
+      "forecast_hour": 15,
+      "abs_hour": 15,
+      "p10_kl": 144.179,
+      "p50_kl": 192.943,
+      "p90_kl": 241.707,
+      "baseline_level_pct": 20.0
+    },
+    {
+      "zone_id": "Z3",
+      "forecast_hour": 16,
+      "abs_hour": 16,
+      "p10_kl": 168.128,
+      "p50_kl": 220.293,
+      "p90_kl": 272.459,
+      "baseline_level_pct": 20.0
+    },
+    {
+      "zone_id": "Z3",
+      "forecast_hour": 17,
+      "abs_hour": 17,
+      "p10_kl": 192.735,
+      "p50_kl": 246.58,
+      "p90_kl": 300.426,
+      "baseline_level_pct": 20.0
+    },
+    {
+      "zone_id": "Z3",
+      "forecast_hour": 18,
+      "abs_hour": 18,
+      "p10_kl": 179.07,
+      "p50_kl": 223.391,
+      "p90_kl": 267.712,
+      "baseline_level_pct": 20.0
+    },
+    {
+      "zone_id": "Z3",
+      "forecast_hour": 19,
+      "abs_hour": 19,
+      "p10_kl": 154.419,
+      "p50_kl": 187.957,
+      "p90_kl": 221.494,
+      "baseline_level_pct": 20.0
+    },
+    {
+      "zone_id": "Z3",
+      "forecast_hour": 20,
+      "abs_hour": 20,
+      "p10_kl": 107.181,
+      "p50_kl": 127.596,
+      "p90_kl": 148.012,
+      "baseline_level_pct": 20.0
+    },
+    {
+      "zone_id": "Z3",
+      "forecast_hour": 21,
+      "abs_hour": 21,
+      "p10_kl": 104.474,
+      "p50_kl": 122.059,
+      "p90_kl": 139.643,
+      "baseline_level_pct": 20.0
+    },
+    {
+      "zone_id": "Z3",
+      "forecast_hour": 22,
+      "abs_hour": 22,
+      "p10_kl": 101.027,
+      "p50_kl": 116.387,
+      "p90_kl": 131.746,
+      "baseline_level_pct": 20.0
+    },
+    {
+      "zone_id": "Z3",
+      "forecast_hour": 23,
+      "abs_hour": 23,
+      "p10_kl": 96.115,
+      "p50_kl": 109.756,
+      "p90_kl": 123.397,
+      "baseline_level_pct": 20.0
+    },
+    {
+      "zone_id": "Z4",
+      "forecast_hour": 0,
+      "abs_hour": 0,
+      "p10_kl": 63.669,
+      "p50_kl": 72.483,
+      "p90_kl": 81.297,
+      "baseline_level_pct": 54.98
+    },
+    {
+      "zone_id": "Z4",
+      "forecast_hour": 1,
+      "abs_hour": 1,
+      "p10_kl": 63.96,
+      "p50_kl": 73.037,
+      "p90_kl": 82.115,
+      "baseline_level_pct": 51.94
+    },
+    {
+      "zone_id": "Z4",
+      "forecast_hour": 2,
+      "abs_hour": 2,
+      "p10_kl": 70.634,
+      "p50_kl": 81.373,
+      "p90_kl": 92.112,
+      "baseline_level_pct": 48.55
+    },
+    {
+      "zone_id": "Z4",
+      "forecast_hour": 3,
+      "abs_hour": 3,
+      "p10_kl": 72.7,
+      "p50_kl": 84.936,
+      "p90_kl": 97.172,
+      "baseline_level_pct": 45.01
+    },
+    {
+      "zone_id": "Z4",
+      "forecast_hour": 4,
+      "abs_hour": 4,
+      "p10_kl": 72.334,
+      "p50_kl": 86.112,
+      "p90_kl": 99.89,
+      "baseline_level_pct": 41.42
+    },
+    {
+      "zone_id": "Z4",
+      "forecast_hour": 5,
+      "abs_hour": 5,
+      "p10_kl": 102.644,
+      "p50_kl": 124.936,
+      "p90_kl": 147.229,
+      "baseline_level_pct": 36.21
+    },
+    {
+      "zone_id": "Z4",
+      "forecast_hour": 6,
+      "abs_hour": 6,
+      "p10_kl": 174.099,
+      "p50_kl": 217.189,
+      "p90_kl": 260.28,
+      "baseline_level_pct": 36.21
+    },
+    {
+      "zone_id": "Z4",
+      "forecast_hour": 7,
+      "abs_hour": 7,
+      "p10_kl": 195.138,
+      "p50_kl": 249.654,
+      "p90_kl": 304.17,
+      "baseline_level_pct": 36.21
+    },
+    {
+      "zone_id": "Z4",
+      "forecast_hour": 8,
+      "abs_hour": 8,
+      "p10_kl": 185.546,
+      "p50_kl": 243.116,
+      "p90_kl": 300.685,
+      "baseline_level_pct": 36.21
+    },
+    {
+      "zone_id": "Z4",
+      "forecast_hour": 9,
+      "abs_hour": 9,
+      "p10_kl": 152.749,
+      "p50_kl": 204.411,
+      "p90_kl": 256.073,
+      "baseline_level_pct": 36.21
+    },
+    {
+      "zone_id": "Z4",
+      "forecast_hour": 10,
+      "abs_hour": 10,
+      "p10_kl": 132.942,
+      "p50_kl": 180.832,
+      "p90_kl": 228.722,
+      "baseline_level_pct": 36.21
+    },
+    {
+      "zone_id": "Z4",
+      "forecast_hour": 11,
+      "abs_hour": 11,
+      "p10_kl": 127.376,
+      "p50_kl": 175.09,
+      "p90_kl": 222.804,
+      "baseline_level_pct": 36.21
+    },
+    {
+      "zone_id": "Z4",
+      "forecast_hour": 12,
+      "abs_hour": 12,
+      "p10_kl": 124.735,
+      "p50_kl": 172.096,
+      "p90_kl": 219.456,
+      "baseline_level_pct": 36.21
+    },
+    {
+      "zone_id": "Z4",
+      "forecast_hour": 13,
+      "abs_hour": 13,
+      "p10_kl": 131.134,
+      "p50_kl": 180.256,
+      "p90_kl": 229.378,
+      "baseline_level_pct": 36.21
+    },
+    {
+      "zone_id": "Z4",
+      "forecast_hour": 14,
+      "abs_hour": 14,
+      "p10_kl": 128.487,
+      "p50_kl": 174.773,
+      "p90_kl": 221.058,
+      "baseline_level_pct": 36.21
+    },
+    {
+      "zone_id": "Z4",
+      "forecast_hour": 15,
+      "abs_hour": 15,
+      "p10_kl": 124.575,
+      "p50_kl": 166.708,
+      "p90_kl": 208.842,
+      "baseline_level_pct": 36.21
+    },
+    {
+      "zone_id": "Z4",
+      "forecast_hour": 16,
+      "abs_hour": 16,
+      "p10_kl": 137.095,
+      "p50_kl": 179.632,
+      "p90_kl": 222.169,
+      "baseline_level_pct": 36.21
+    },
+    {
+      "zone_id": "Z4",
+      "forecast_hour": 17,
+      "abs_hour": 17,
+      "p10_kl": 161.49,
+      "p50_kl": 206.606,
+      "p90_kl": 251.722,
+      "baseline_level_pct": 36.21
+    },
+    {
+      "zone_id": "Z4",
+      "forecast_hour": 18,
+      "abs_hour": 18,
+      "p10_kl": 137.485,
+      "p50_kl": 171.513,
+      "p90_kl": 205.541,
+      "baseline_level_pct": 36.21
+    },
+    {
+      "zone_id": "Z4",
+      "forecast_hour": 19,
+      "abs_hour": 19,
+      "p10_kl": 114.84,
+      "p50_kl": 139.781,
+      "p90_kl": 164.723,
+      "baseline_level_pct": 36.21
+    },
+    {
+      "zone_id": "Z4",
+      "forecast_hour": 20,
+      "abs_hour": 20,
+      "p10_kl": 100.243,
+      "p50_kl": 119.337,
+      "p90_kl": 138.431,
+      "baseline_level_pct": 36.21
+    },
+    {
+      "zone_id": "Z4",
+      "forecast_hour": 21,
+      "abs_hour": 21,
+      "p10_kl": 86.701,
+      "p50_kl": 101.294,
+      "p90_kl": 115.886,
+      "baseline_level_pct": 36.21
+    },
+    {
+      "zone_id": "Z4",
+      "forecast_hour": 22,
+      "abs_hour": 22,
+      "p10_kl": 67.478,
+      "p50_kl": 77.737,
+      "p90_kl": 87.996,
+      "baseline_level_pct": 32.98
+    },
+    {
+      "zone_id": "Z4",
+      "forecast_hour": 23,
+      "abs_hour": 23,
+      "p10_kl": 62.368,
+      "p50_kl": 71.219,
+      "p90_kl": 80.071,
+      "baseline_level_pct": 30.01
+    }
+  ],
+  "alerts": [
+    {
+      "zone_id": "Z2",
+      "risk_type": "SHORTAGE",
+      "breach_hour": 23,
+      "abs_hour": 23,
+      "lead_time_hours": 23,
+      "deficit_or_spill_kl": 21.96,
+      "severity": "WATCH"
+    },
+    {
+      "zone_id": "Z3",
+      "risk_type": "SHORTAGE",
+      "breach_hour": 8,
+      "abs_hour": 8,
+      "lead_time_hours": 8,
+      "deficit_or_spill_kl": 5.18,
+      "severity": "WARNING"
+    },
+    {
+      "zone_id": "Z3",
+      "risk_type": "SHORTAGE",
+      "breach_hour": 23,
+      "abs_hour": 23,
+      "lead_time_hours": 23,
+      "deficit_or_spill_kl": 65.84,
+      "severity": "WARNING"
+    }
+  ],
+  "model_metrics": {},
+  "initial_tank_levels_kl": {
+    "Z1": 780.0,
+    "Z2": 825.0000000000001,
+    "Z3": 780.0,
+    "Z4": 696.0
+  },
+  "fixed_pump_schedule": {
+    "Z1": [
+      56.1,
+      52.6,
+      51.06,
+      60.71,
+      63.45,
+      75.92,
+      114.29,
+      120.21,
+      119.0,
+      107.91,
+      100.93,
+      99.03,
+      102.35,
+      99.95,
+      101.87,
+      97.97,
+      101.91,
+      106.27,
+      107.01,
+      100.92,
+      82.24,
+      74.87,
+      63.66,
+      55.89
+    ],
+    "Z2": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      242.31,
+      247.99,
+      242.16,
+      231.76,
+      227.34,
+      233.47,
+      232.1,
+      217.98,
+      189.28,
+      176.41,
+      129.36,
+      86.84,
+      54.85,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Z3": [
+      39.24,
+      33.21,
+      31.15,
+      29.3,
+      33.06,
+      215.87,
+      300,
+      300,
+      300,
+      256.78,
+      196.8,
+      177.29,
+      216.31,
+      209.8,
+      189.36,
+      192.94,
+      220.29,
+      246.58,
+      223.39,
+      187.96,
+      127.6,
+      122.06,
+      116.39,
+      43.9
+    ],
+    "Z4": [
+      36.24,
+      36.52,
+      40.69,
+      42.47,
+      43.06,
+      62.47,
+      217.19,
+      249.65,
+      243.12,
+      204.41,
+      180.83,
+      175.09,
+      172.1,
+      180.26,
+      174.77,
+      166.71,
+      179.63,
+      206.61,
+      171.51,
+      139.78,
+      119.34,
+      101.29,
+      38.87,
+      35.61
+    ]
+  }
+}
